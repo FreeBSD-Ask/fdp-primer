@@ -5,3 +5,4 @@
   - 第二轮（准确性）：逐行核对两个 Makefile 的非注释行（182 行、66 行）完全一致；核对 mdoc、vimrc、nanorc、emacs-lisp、AsciiDoc 与 DocBook 示例；修正 11.3.5.1/11.3.5.2、12.5.2.1/12.5.2.2、4.4.1.1–4.4.1.4、4.5.1.1 的标题层级。
   - 第三轮（语言与术语）：统一 repository→存储库、Port/Ports、jail、commit bit→提交权限等译名；清除直角引号与英文直引号；检查 CJK 空格、重复字与常见错别字。
   - 完整复查：`script/compare_structure.py` 结构对账 0 差异（17 个英文目录、85 个 H2）；SUMMARY 标题与 H1 0 差异；markdownlint 0 issue；内部相对链接 0 缺失；替换上游已失效的 Hugo 静态文件链接。
+  - 2026.12.11 按用户要求：7.1 改用 HTML 表格还原英文源的三栏对比结构（DocBook/AsciiDoc）；第 10 章的 10 张 Weblate 截图全部下载并本地化到 `images/books/fdp-primer/`，正文改为相对路径引用；项目规范相应记录 HTML 表格的唯一例外与图片本地化要求。
