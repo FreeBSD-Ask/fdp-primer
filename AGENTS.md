@@ -222,5 +222,4 @@ This file provides guidance to AI coding agents when working with code in this r
     - **分隔行 dash 数量公式**：若某列内容显示宽度为 W，则分隔行该列总宽（含两侧空格）也应为 W，dash 数量 = W − 2
   - **MD056 表格列数规则**：表头声明几列，所有数据行都必须有几列。
 
-- **textlint**：仅启用 CJK/英文空格检查（如本地配置）。
 - **lychee**（`.github/lychee.toml`）：6 线程、30 并发、30 秒超时、最多 3 次重试、Chrome UA，排除私有 IP 和 `ftp.freebsd.org`。

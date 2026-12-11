@@ -2,7 +2,7 @@
 
 面向新贡献者的 FreeBSD 文档项目入门指南。
 
-[![翻译进度](https://img.shields.io/badge/翻译进度-初译完成-brightgreen)](CHANGELOG.md)
+[![翻译进度](https://img.shields.io/badge/翻译进度-翻译与校对完成-brightgreen)](CHANGELOG.md)
 
 FreeBSD 官方《FreeBSD Documentation Project Primer for New Contributors》的中文翻译项目，同时提供 GitBook 与 GitHub 两种阅读方式。
 
@@ -13,6 +13,7 @@ FreeBSD 官方《FreeBSD Documentation Project Primer for New Contributors》的
 - ✅ 前言、第 1–15 章、附录 A 翻译完成
 - ✅ 目录与英文源逐节对应（85 个小节文件）
 - ✅ Q-A 严格流程：三轮逐句校对 + 一轮完整复查
+- ✅ 结构对账、markdownlint、内部链接检查通过
 - 🔄 持续进行英文原版同步与质量改进
 
 ## 快速开始

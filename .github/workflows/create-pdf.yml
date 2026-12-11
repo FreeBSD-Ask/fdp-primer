@@ -79,7 +79,7 @@ jobs:
         run: echo "RELEASE_TAG=$(date +'%Y.%m.%d')" >> $GITHUB_ENV
 
       - name: 获取前一个标签
-        working-directory: Handbook
+        working-directory: fdp-primer
         run: |
           timedatectl
           git fetch --tags --force
@@ -87,7 +87,7 @@ jobs:
           echo "PREVIOUS_TAG=$PREVIOUS_TAG" >> $GITHUB_ENV
 
       - name: 创建 Git 标签
-        working-directory: Handbook
+        working-directory: fdp-primer
         run: |
           timedatectl
           git config --global user.email "yklaxds@gmail.com"
@@ -101,7 +101,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           sinceTag: ${{ env.PREVIOUS_TAG }}
           user: FreeBSD-Ask
-          repo: Handbook
+          repo: fdp-primer
 
       - name: 读取变更日志内容
         id: read_changelog
