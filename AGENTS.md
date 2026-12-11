@@ -103,7 +103,7 @@ This file provides guidance to AI coding agents when working with code in this r
 - **提示块：** tip/important/note/warning/caution 使用 `>` 缩进引用，关键词 **加粗**。
 - **代码块：** 无法判断语言时使用 ` ```sh ` 兜底，禁止使用 `text` 作为代码块标记，不窜改既有的 ` ```ini `、` ```xml `、` ```asciidoc ` 等标记。
 - **表格：** 一律居中。
-- **禁止 HTML：** 本项目不支持任何 HTML 语法。
+- **禁止 HTML：** 本项目不支持任何 HTML 语法，唯一例外是源文表格含代码块、Markdown 无法表达时（如 7.1 的 DocBook/AsciiDoc 对比表），可用 HTML `<table>` 还原原始表格结构。
 - **文件命名：** 使用拼音 slug，文件名中不得包含空格、中文字符或英文冒号 `:`，必须兼容 Windows 操作系统对文件名的要求。
 - **路径与 IP：** 全书正文中的路径（带 `/` 或 `\` 的，如 `/etc/rc.conf`、`/usr/local/etc/`）和 IP 地址一律使用 **加粗**，不使用反引号 `` ` `` 包裹；不要混合使用 `*` 和 `` ` ``。
 - **命令、选项、参数：** 使用行内代码（反引号）包裹。不带选项和参数的裸命令（如 mv、cp）一般不加反引号。
@@ -134,7 +134,7 @@ This file provides guidance to AI coding agents when working with code in this r
 
 ### 图片
 
-正文插图使用标准 Markdown 图片语法。本书图片引用 FreeBSD 官方文档站点的 `https://docs.freebsd.org/images/books/fdp-primer/` 资源；不要改为本地相对路径，除非同时提交图片文件。
+正文插图使用标准 Markdown 图片语法。截图等图片已全部本地化，存放在 `images/books/fdp-primer/`，引用时使用相对路径（如 `../images/books/fdp-primer/weblate-login.png`）；上游对应资源为 `https://docs.freebsd.org/images/books/fdp-primer/`。新增图片时必须同时提交图片文件，不得只写远程地址。
 
 ## 翻译流程
 

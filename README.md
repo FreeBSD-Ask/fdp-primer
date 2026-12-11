@@ -30,7 +30,8 @@ fdp-primer/
 ├── di-2-zhang-gong-ju/           # 第 2 章
 ├── ...
 ├── di-15-zhang-ling-qing-can-yue/ # 第 15 章
-└── fu-lu-a.-shi-li/              # 附录 A
+├── fu-lu-a.-shi-li/              # 附录 A
+└── images/books/fdp-primer/      # 本地化的图片资源
 ```
 
 `en/` 为英文 AsciiDoc 原版归档（已被 `.gitignore` 排除），仅用于本地对照，不入库。
