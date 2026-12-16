@@ -6,3 +6,4 @@
   - 第三轮（语言与术语）：统一 repository→存储库、Port/Ports、jail、commit bit→提交权限等译名；清除直角引号与英文直引号；检查 CJK 空格、重复字与常见错别字。
   - 完整复查：`script/compare_structure.py` 结构对账 0 差异（17 个英文目录、85 个 H2）；SUMMARY 标题与 H1 0 差异；markdownlint 0 issue；内部相对链接 0 缺失；替换上游已失效的 Hugo 静态文件链接。
   - 2026.12.11 按用户要求：7.1 改用 HTML 表格还原英文源的三栏对比结构（DocBook/AsciiDoc）；第 10 章的 10 张 Weblate 截图全部下载并本地化到 `images/books/fdp-primer/`，正文改为相对路径引用；项目规范相应记录 HTML 表格的唯一例外与图片本地化要求。
+- 2026.12.17 倒装句全量复核：以 `en/` 英文原版为唯一基准，逐章逐句核对全部 85 个小节，改写英文语序直译的中文表达（长定语堆叠、无主被动句、状语后置、“始终”置于句首、“as much as possible”拆译为“越多越好”等），涉及 37 个文件、75 行改动。顺带修正的错译：11.5“新手手册页”→“新手册页”，4.4“示例表”→“示例目录”（Table of Examples），4.2 LICENSE 行。4.2 的 Hugo static 链接经联网核实：`content-management/static-files/` 已 404，保留此前替换的有效链接 `getting-started/directory-structure/`。markdownlint 0 issue。
