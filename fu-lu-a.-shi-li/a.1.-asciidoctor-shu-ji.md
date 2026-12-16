@@ -1,6 +1,6 @@
 # A.1.AsciiDoctor 书籍
 
-这些示例并不详尽——它们没有包含所有可能希望使用的元素，尤其是在文档的 Front Matter 中。要查看更多 AsciiDoctor 示例，请查看本文件以及 Git **doc** 存储库中其他文档的 AsciiDoc 源，或从 <https://cgit.freebsd.org/doc/> 开始在线查看。
+这些示例并不详尽——没有包含所有可能希望使用的元素，尤其是在文档的 Front Matter 中。要查看更多 AsciiDoctor 示例，请查看本文件以及 Git **doc** 存储库中其他文档的 AsciiDoc 源，或从 <https://cgit.freebsd.org/doc/> 开始在线查看。
 
 **示例：AsciiDoctor 书籍**
 
